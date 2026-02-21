@@ -1,0 +1,44 @@
+
+#dv {
+   background-color: white;
+    text-align: center;
+    height: 370px;
+    width: 500px;
+    border-color: blue;
+    border-width: 10px;
+    border-radius: 30px;
+    margin: 0 auto;
+    outline: 10px solid green;
+}
+
+#btn1 {
+    height: 30px;
+    width: 100px;
+    background-color: rgb(7, 97, 7);
+    color: white;
+    font-size: medium;
+    transition: .2s;
+}
+
+#btn1:hover {
+    height: 38px;
+    width: 108px;
+    background-color: rgb(13, 167, 13);
+}
+
+#btn2 {
+    background-color: crimson;
+    color: white;
+    height: 30px;
+    width: 110px;
+    font-size: medium;
+}
+
+@keyframes mymove {
+  from {font-size: 10px;}
+  to {font-size: 20px;}
+}
+
+.animatsioon {
+animation: mymove .4s ease 1;
+}
